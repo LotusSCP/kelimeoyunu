@@ -1,0 +1,31 @@
+:root {
+  --bg: #070b14;
+  --bg-card: #10182a;
+  --text: #f4f6fb;
+  --muted: #8b95ab;
+  --amber: #e8b84a;
+  --amber-dim: #8a6a22;
+  --red: #e24b4b;
+  --line: rgba(255, 255, 255, 0.08);
+  --font: "Outfit", system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+}
+
+button,
+input {
+  font-family: inherit;
+}

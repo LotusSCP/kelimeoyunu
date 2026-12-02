@@ -1,0 +1,88 @@
+.buzz {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: 24px;
+  gap: 20px;
+  background: #05070c;
+}
+
+.buzz header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.buzz h1 {
+  margin: 0;
+  letter-spacing: 0.16em;
+  color: var(--amber);
+}
+
+.buzz p {
+  margin: 0;
+  color: var(--muted);
+  font-weight: 700;
+}
+
+.buzz.live p {
+  color: #7dff9a;
+}
+
+.pads {
+  flex: 1;
+  display: grid;
+  gap: 16px;
+  min-height: 70vh;
+}
+
+.pads-4 {
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+}
+
+.pads-1 {
+  grid-template-columns: 1fr;
+}
+
+.pad {
+  border: 4px solid var(--line);
+  border-radius: 28px;
+  background: #121a2c;
+  color: var(--text);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  cursor: pointer;
+  touch-action: manipulation;
+  user-select: none;
+}
+
+.pad:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.pad.mine {
+  border-color: var(--amber);
+  box-shadow: 0 0 32px rgba(232, 184, 74, 0.35);
+}
+
+.pad.flash {
+  background: #2a3a18;
+  border-color: #9dff7a;
+}
+
+.pad-id {
+  font-size: 28px;
+  color: var(--muted);
+  font-weight: 800;
+}
+
+.pad-name {
+  font-size: 42px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+}

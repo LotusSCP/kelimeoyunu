@@ -1,0 +1,16 @@
+{
+  "id": "round2-p3",
+  "round": "round2",
+  "links": [
+    { "question": "Mısır'ın başkenti neresidir?", "answer": "Kahire", "hint": "Nil" },
+    { "question": "Kahire hangi nehrin kıyısındadır?", "answer": "Nil", "hint": "Afrika" },
+    { "question": "Nil hangi denize dökülür?", "answer": "Akdeniz", "hint": "Kuzey" },
+    { "question": "Nil deltasındaki eski liman kenti?", "answer": "İskenderiye", "hint": "İskender" },
+    { "question": "İskenderiye feneri kaç harikadan biriydi?", "answer": "Yedi", "hint": "Antik" },
+    { "question": "Yedi harikadan Mısır'daki?", "answer": "Keops Piramidi", "hint": "Gize" },
+    { "question": "Keops piramidi hangi plato üzerindedir?", "answer": "Gize", "hint": "Sfenks" },
+    { "question": "Gize Sfenksi'nin yüzü kime aittir?", "answer": "Kefren", "hint": "Firavun" },
+    { "question": "Firavunlar hangi yazıyı kullandı?", "answer": "Hiyeroglif", "hint": "Taş" },
+    { "question": "Hiyeroglifleri çözen taş?", "answer": "Rosetta", "hint": "Champollion" }
+  ]
+}

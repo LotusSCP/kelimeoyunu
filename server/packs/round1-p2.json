@@ -1,0 +1,16 @@
+{
+  "id": "round1-p2",
+  "round": "round1",
+  "links": [
+    { "question": "İtalya'nın başkenti neresidir?", "answer": "Roma", "hint": "Colosseum" },
+    { "question": "Roma hangi nehrin kıyısındadır?", "answer": "Tiber", "hint": "Nehir" },
+    { "question": "Tiber hangi denize dökülür?", "answer": "Tiren Denizi", "hint": "Akdeniz" },
+    { "question": "Akdeniz'in en büyük adası hangisidir?", "answer": "Sicilya", "hint": "İtalya" },
+    { "question": "Sicilya'nın yanardağı nedir?", "answer": "Etna", "hint": "Volkan" },
+    { "question": "Etna hangi ülkede?", "answer": "İtalya", "hint": "Çizme" },
+    { "question": "İtalya hangi yarımadadadır?", "answer": "Apenin", "hint": "Çizme" },
+    { "question": "Apeninler hangi sıradağlardır?", "answer": "Apenin Dağları", "hint": "Omurga" },
+    { "question": "Bu dağlar hangi denize paraleldir?", "answer": "Adriyatik", "hint": "Doğu" },
+    { "question": "Adriyatik'in karşısındaki ülke?", "answer": "Hırvatistan", "hint": "Balkan" }
+  ]
+}

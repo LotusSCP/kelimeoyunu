@@ -1,0 +1,16 @@
+{
+  "id": "round1-p3",
+  "round": "round1",
+  "links": [
+    { "question": "Fransa'nın başkenti neresidir?", "answer": "Paris", "hint": "Sen" },
+    { "question": "Paris'teki demir kule?", "answer": "Eyfel", "hint": "1889" },
+    { "question": "Eyfel hangi fuar için yapıldı?", "answer": "Dünya Fuarı", "hint": "Expo" },
+    { "question": "1889 Dünya Fuarı hangi yıldönümüydü?", "answer": "Fransız Devrimi", "hint": "1789" },
+    { "question": "Fransız Devrimi hangi yılda başladı?", "answer": "1789", "hint": "Bastille" },
+    { "question": "Bastille hangi yapıdır?", "answer": "Hapishane", "hint": "Kale" },
+    { "question": "Hapishane düşüşü hangi gündür?", "answer": "14 Temmuz", "hint": "Bayram" },
+    { "question": "14 Temmuz Fransa'da ne olarak kutlanır?", "answer": "Ulusal bayram", "hint": "Fête" },
+    { "question": "Fransa'nın milli marşı nedir?", "answer": "La Marseillaise", "hint": "Marsilya" },
+    { "question": "Marsilya hangi denize kıyıdır?", "answer": "Akdeniz", "hint": "Güney" }
+  ]
+}

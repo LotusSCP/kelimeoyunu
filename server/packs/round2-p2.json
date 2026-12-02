@@ -1,0 +1,16 @@
+{
+  "id": "round2-p2",
+  "round": "round2",
+  "links": [
+    { "question": "İspanya'nın başkenti neresidir?", "answer": "Madrid", "hint": "Plaza" },
+    { "question": "Madrid hangi nehre yakındır?", "answer": "Manzanares", "hint": "Nehir" },
+    { "question": "İspanya hangi yarımadadadır?", "answer": "İber", "hint": "Portekiz" },
+    { "question": "İber Yarımadası'nın diğer ülkesi?", "answer": "Portekiz", "hint": "Lizbon" },
+    { "question": "Portekiz'in başkenti neresidir?", "answer": "Lizbon", "hint": "Tejo" },
+    { "question": "Lizbon hangi okyanusa açılır?", "answer": "Atlas", "hint": "Atlantik" },
+    { "question": "Atlas Okyanusu'ndaki ünlü ada ülkesi?", "answer": "İzlanda", "hint": "Volkan" },
+    { "question": "İzlanda'nın başkenti?", "answer": "Reykjavik", "hint": "Reyk" },
+    { "question": "Reykjavik hangi dilde konuşulur?", "answer": "İzlandaca", "hint": "Nordik" },
+    { "question": "Nordik ülkelerden biri daha?", "answer": "Norveç", "hint": "Oslo" }
+  ]
+}

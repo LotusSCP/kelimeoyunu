@@ -1,0 +1,56 @@
+{
+  "id": "round3-b",
+  "round": "round3",
+  "links": [
+    {
+      "question": "Dünyanın en kalabalık ülkelerinden biri hangisidir?",
+      "answer": "Çin",
+      "hint": "Asya"
+    },
+    {
+      "question": "Çin'in başkenti neresidir?",
+      "answer": "Pekin",
+      "hint": "Olimpiyat"
+    },
+    {
+      "question": "Pekin hangi kıtadadır?",
+      "answer": "Asya",
+      "hint": "Doğu"
+    },
+    {
+      "question": "Asya'nın en uzun nehri hangisidir?",
+      "answer": "Yangtze",
+      "hint": "Çin"
+    },
+    {
+      "question": "Yangtze hangi denize dökülür?",
+      "answer": "Doğu Çin Denizi",
+      "hint": "Doğu"
+    },
+    {
+      "question": "Doğu Çin Denizi'ne kıyısı olan ada ülkesi hangisidir?",
+      "answer": "Japonya",
+      "hint": "Tokyo"
+    },
+    {
+      "question": "Japonya'nın başkenti neresidir?",
+      "answer": "Tokyo",
+      "hint": "Tōkyō"
+    },
+    {
+      "question": "Tokyo 2020 Olimpiyatları fiilen hangi yılda yapıldı?",
+      "answer": "2021",
+      "hint": "Pandemi"
+    },
+    {
+      "question": "2021'de Türkiye'nin cumhurbaşkanı kimdi?",
+      "answer": "Recep Tayyip Erdoğan",
+      "hint": "Erdoğan"
+    },
+    {
+      "question": "Erdoğan'ın doğduğu şehir hangisidir?",
+      "answer": "İstanbul",
+      "hint": "Boğaz"
+    }
+  ]
+}

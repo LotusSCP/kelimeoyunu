@@ -1,0 +1,16 @@
+{
+  "id": "round1-p1",
+  "round": "round1",
+  "links": [
+    { "question": "Türkiye'nin başkenti neresidir?", "answer": "Ankara", "hint": "İç Anadolu" },
+    { "question": "Ankara'nın simgesi olan anıt hangisidir?", "answer": "Anıtkabir", "hint": "Atatürk" },
+    { "question": "Anıtkabir hangi tepededir?", "answer": "Rasattepe", "hint": "Tepe" },
+    { "question": "Atatürk hangi yıl vefat etti?", "answer": "1938", "hint": "Otuz" },
+    { "question": "1938'de cumhurbaşkanı kim oldu?", "answer": "İsmet İnönü", "hint": "İnönü" },
+    { "question": "İnönü hangi savaşın adını taşır?", "answer": "İnönü Muharebeleri", "hint": "Kütahya" },
+    { "question": "Bu muharebeler hangi savaşın parçasıdır?", "answer": "Kurtuluş Savaşı", "hint": "Milli" },
+    { "question": "Kurtuluş Savaşı'nın başkomutanı kimdi?", "answer": "Mustafa Kemal", "hint": "Kemal" },
+    { "question": "Mustafa Kemal'e Atatürk soyadı hangi yıl verildi?", "answer": "1934", "hint": "Soyadı" },
+    { "question": "Soyadı Kanunu hangi yılda çıktı?", "answer": "1934", "hint": "Aynı yıl" }
+  ]
+}

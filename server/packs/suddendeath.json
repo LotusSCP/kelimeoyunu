@@ -1,0 +1,26 @@
+{
+  "id": "suddendeath",
+  "round": "suddendeath",
+  "links": [
+    {
+      "question": "Türkiye'nin başkenti neresidir?",
+      "answer": "Ankara"
+    },
+    {
+      "question": "Ankara'nın plaka kodu nedir?",
+      "answer": "06"
+    },
+    {
+      "question": "6 kıtadan Avrupa'nın en kalabalık ülkesi hangisidir?",
+      "answer": "Rusya"
+    },
+    {
+      "question": "Rusya'nın başkenti neresidir?",
+      "answer": "Moskova"
+    },
+    {
+      "question": "Moskova'daki ünlü meydanın adı nedir?",
+      "answer": "Kızıl Meydan"
+    }
+  ]
+}

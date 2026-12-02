@@ -1,0 +1,291 @@
+.host {
+  display: grid;
+  grid-template-columns: minmax(280px, 42%) 1fr;
+  grid-template-rows: 1fr auto;
+  height: 100%;
+  min-height: 100vh;
+}
+
+.preview {
+  grid-row: 1;
+  background: #000;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  padding: 16px;
+}
+
+.preview-clip {
+  width: calc(1920px * 0.34);
+  height: calc(1080px * 0.34);
+  overflow: hidden;
+}
+
+.preview-frame {
+  width: 1920px;
+  height: 1080px;
+  transform-origin: top left;
+  pointer-events: none;
+}
+
+.preview-frame .stage {
+  width: 1920px;
+  height: 1080px;
+}
+
+.controls {
+  grid-row: 1;
+  padding: 28px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  overflow: auto;
+}
+
+.controls h1 {
+  margin: 0;
+  font-size: 28px;
+  letter-spacing: 0.08em;
+  color: var(--amber);
+}
+
+.controls h2 {
+  margin: 0 0 8px;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--muted);
+}
+
+.names {
+  display: grid;
+  gap: 12px;
+}
+
+.names label {
+  display: grid;
+  grid-template-columns: 48px 1fr;
+  gap: 12px;
+  align-items: center;
+}
+
+.names span {
+  color: var(--muted);
+  font-weight: 700;
+}
+
+.names input {
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  color: var(--text);
+  font-size: 22px;
+  padding: 12px 14px;
+  border-radius: 10px;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.actions button {
+  border: none;
+  border-radius: 12px;
+  padding: 14px 20px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.actions .primary {
+  background: var(--amber);
+  color: #1a1204;
+}
+
+.actions .ghost {
+  background: transparent;
+  color: var(--text);
+  border: 1px solid var(--line);
+}
+
+.readonly {
+  background: #3a2010;
+  color: #ffd2a8;
+  padding: 12px 14px;
+  border-radius: 10px;
+}
+
+.status {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 20px;
+  border-top: 1px solid var(--line);
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.status .ok {
+  color: var(--amber);
+}
+
+.status .bad {
+  color: var(--red);
+}
+
+.round3-host {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.host-question {
+  margin: 0;
+  font-size: 18px;
+  line-height: 1.35;
+}
+
+.host-answer {
+  margin: 0;
+  font-size: 36px;
+  font-weight: 800;
+  color: var(--amber);
+  letter-spacing: 0.04em;
+}
+
+.host-next {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.lock-row,
+.judge {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.lock-btn,
+.judge button {
+  border: 1px solid var(--line);
+  background: var(--bg-card);
+  color: var(--text);
+  border-radius: 12px;
+  padding: 12px 16px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.lock-btn.on {
+  border-color: var(--amber);
+  color: var(--amber);
+}
+
+.judge .correct {
+  background: #1f6b3a;
+  border-color: #1f6b3a;
+}
+
+.judge .wrong {
+  background: var(--red);
+  border-color: var(--red);
+}
+
+.judge .ghost {
+  background: transparent;
+}
+
+button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.r1-strip {
+  display: grid;
+  gap: 6px;
+  font-size: 14px;
+}
+
+.strip-row {
+  display: grid;
+  grid-template-columns: 88px 1fr auto;
+  gap: 8px;
+  padding: 6px 8px;
+  border-radius: 8px;
+  color: var(--muted);
+}
+
+.strip-row.on {
+  background: var(--bg-card);
+  color: var(--text);
+}
+
+.host-answer-sm {
+  color: var(--amber);
+  font-weight: 700;
+}
+
+.judge .primary {
+  background: var(--amber);
+  color: #1a1204;
+  border-color: var(--amber);
+}
+
+.status .hotkeys {
+  opacity: 0.65;
+  font-size: 12px;
+}
+
+.packs {
+  border-top: 1px solid var(--line);
+  padding-top: 12px;
+}
+
+.packs summary {
+  cursor: pointer;
+  color: var(--muted);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-size: 13px;
+}
+
+.pack-toolbar,
+.pack-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 12px 0;
+}
+
+.pack-toolbar select,
+.pack-meta input,
+.pack-meta select,
+.pack-link input {
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  color: var(--text);
+  border-radius: 8px;
+  padding: 8px 10px;
+  font: inherit;
+}
+
+.pack-links {
+  display: grid;
+  gap: 8px;
+}
+
+.pack-link {
+  display: grid;
+  grid-template-columns: 28px 2fr 1fr 1fr;
+  gap: 8px;
+  align-items: center;
+}
+
+.pack-link span {
+  color: var(--muted);
+  font-size: 12px;
+}

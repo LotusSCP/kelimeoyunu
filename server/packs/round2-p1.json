@@ -1,0 +1,16 @@
+{
+  "id": "round2-p1",
+  "round": "round2",
+  "links": [
+    { "question": "Yunanistan'ın başkenti neresidir?", "answer": "Atina", "hint": "Akropol" },
+    { "question": "Atina'daki ünlü tapınak?", "answer": "Parthenon", "hint": "Athena" },
+    { "question": "Parthenon hangi tanrıçaya adanmıştır?", "answer": "Athena", "hint": "Bilgelik" },
+    { "question": "Athena'nın simgesi hangi kuştur?", "answer": "Baykuş", "hint": "Gece" },
+    { "question": "Baykuş hangi takımyıldızda da geçer?", "answer": "Yok", "hint": "Mit" },
+    { "question": "Yunan mitolojisinin en yüksek dağı?", "answer": "Olimpos", "hint": "Tanrılar" },
+    { "question": "Olimpos'ta kim hükmeder?", "answer": "Zeus", "hint": "Şimşek" },
+    { "question": "Zeus'un eşi kimdir?", "answer": "Hera", "hint": "Evlilik" },
+    { "question": "Hera hangi hayvanla özdeşleşir?", "answer": "Tavus kuşu", "hint": "Kuş" },
+    { "question": "Tavus kuşu hangi kıtaya özgüdür?", "answer": "Asya", "hint": "Hindistan" }
+  ]
+}

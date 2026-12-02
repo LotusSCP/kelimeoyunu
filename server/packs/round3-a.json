@@ -1,0 +1,56 @@
+{
+  "id": "round3-a",
+  "round": "round3",
+  "links": [
+    {
+      "question": "Almanya'nın başkenti neresidir?",
+      "answer": "Berlin",
+      "hint": "Brandenburg"
+    },
+    {
+      "question": "Berlin'de çekilen Berlin in Berlin filminde rol alan Türk kadın oyuncu kimdir?",
+      "answer": "Hülya Avşar",
+      "hint": "Hülya"
+    },
+    {
+      "question": "Hülya Avşar'ın ilk sinema filmi hangi yıl yayınlandı?",
+      "answer": "1973",
+      "hint": "Yetmiş"
+    },
+    {
+      "question": "1973 yılının ilk günü hangi güne denk gelmiştir?",
+      "answer": "Pazartesi",
+      "hint": "Hafta başı"
+    },
+    {
+      "question": "Pazartesi adı hangi gök cismiyle ilişkilendirilir?",
+      "answer": "Ay",
+      "hint": "Gece"
+    },
+    {
+      "question": "Ay'ın Dünya çevresindeki bir turu yaklaşık kaç gündür?",
+      "answer": "27",
+      "hint": "Yirmi"
+    },
+    {
+      "question": "27 Mayıs 1960'ta Türkiye'de ne yaşanmıştır?",
+      "answer": "Askerî darbe",
+      "hint": "Ordu"
+    },
+    {
+      "question": "Darbeyi gerçekleştiren Millî Birlik Komitesi'nin başkanı kimdi?",
+      "answer": "Cemal Gürsel",
+      "hint": "Gürsel"
+    },
+    {
+      "question": "Cemal Gürsel hangi göreve getirilmiştir?",
+      "answer": "Cumhurbaşkanı",
+      "hint": "Devlet"
+    },
+    {
+      "question": "Türkiye'nin ilk cumhurbaşkanı kimdir?",
+      "answer": "Mustafa Kemal Atatürk",
+      "hint": "Atatürk"
+    }
+  ]
+}

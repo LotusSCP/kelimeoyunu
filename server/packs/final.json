@@ -1,0 +1,16 @@
+{
+  "id": "final-a",
+  "round": "final",
+  "links": [
+    { "question": "İstanbul'un iki kıtayı birleştiren boğazı?", "answer": "Boğaziçi", "hint": "Boğaz" },
+    { "question": "Boğaziçi'nde bulunan ünlü saray?", "answer": "Dolmabahçe", "hint": "Saray" },
+    { "question": "Dolmabahçe hangi padişah döneminde tamamlandı?", "answer": "Abdülmecid", "hint": "Mecid" },
+    { "question": "Abdülmecid'in babası kimdir?", "answer": "II. Mahmud", "hint": "Mahmud" },
+    { "question": "II. Mahmud hangi reformu başlattı?", "answer": "Vaka-i Hayriye", "hint": "Yeniçeri" },
+    { "question": "Yeniçeri Ocağı hangi yılda kaldırıldı?", "answer": "1826", "hint": "On sekiz" },
+    { "question": "1826'dan sonra kurulan ordu?", "answer": "Asakir-i Mansure", "hint": "Mansur" },
+    { "question": "Bu ordunun kurucusu padişah?", "answer": "II. Mahmud", "hint": "Aynı" },
+    { "question": "II. Mahmud'un oğlu Abdülmecid'in fermanı?", "answer": "Tanzimat", "hint": "Gülhane" },
+    { "question": "Tanzimat Fermanı hangi yılda okundu?", "answer": "1839", "hint": "Otuz" }
+  ]
+}

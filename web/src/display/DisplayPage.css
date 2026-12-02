@@ -1,0 +1,55 @@
+body.display-kiosk {
+  cursor: none;
+  overflow: hidden;
+}
+
+.display-viewport {
+  width: 100vw;
+  height: 100vh;
+  display: grid;
+  place-items: center;
+  background: var(--bg);
+}
+
+.display-stage-clip {
+  overflow: hidden;
+}
+
+.display-stage-wrap {
+  transform-origin: top left;
+}
+
+.display-stage-wrap .stage {
+  width: 1920px;
+  height: 1080px;
+}
+
+body.display-kiosk .sound-arm {
+  cursor: pointer;
+}
+
+.sound-arm {
+  position: fixed;
+  z-index: 20;
+  top: 16px;
+  right: 16px;
+  cursor: pointer;
+  border: 1px solid var(--line);
+  background: var(--bg-card);
+  color: var(--text);
+  border-radius: 10px;
+  padding: 10px 14px;
+  font: inherit;
+  font-weight: 700;
+}
+
+html.display-overlay,
+html.display-overlay body,
+html.display-overlay #root,
+body.display-overlay .display-viewport {
+  background: transparent;
+}
+
+body.display-overlay .stage {
+  background: transparent;
+}

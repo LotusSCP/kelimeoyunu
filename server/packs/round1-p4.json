@@ -1,0 +1,16 @@
+{
+  "id": "round1-p4",
+  "round": "round1",
+  "links": [
+    { "question": "Japonya'nın başkenti neresidir?", "answer": "Tokyo", "hint": "Kantō" },
+    { "question": "Tokyo eski adı nedir?", "answer": "Edo", "hint": "Şogun" },
+    { "question": "Edo döneminde kim yönetirdi?", "answer": "Şogun", "hint": "Samuray" },
+    { "question": "Son şogunluk ailesi hangisiydi?", "answer": "Tokugawa", "hint": "Toku" },
+    { "question": "Tokugawa hangi yüzyılda bitti?", "answer": "19", "hint": "Meiji" },
+    { "question": "Meiji Restorasyonu hangi yıl?", "answer": "1868", "hint": "On dokuz" },
+    { "question": "1868'de imparator kimdi?", "answer": "Meiji", "hint": "Mutsuhito" },
+    { "question": "Meiji dönemi Japonya'yı neye açtı?", "answer": "Modernleşme", "hint": "Batı" },
+    { "question": "Japonya hangi kıtadadır?", "answer": "Asya", "hint": "Doğu" },
+    { "question": "Asya'nın doğusundaki okyanus?", "answer": "Pasifik", "hint": "Büyük" }
+  ]
+}

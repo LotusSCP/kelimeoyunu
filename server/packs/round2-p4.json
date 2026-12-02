@@ -1,0 +1,16 @@
+{
+  "id": "round2-p4",
+  "round": "round2",
+  "links": [
+    { "question": "İngiltere'nin başkenti neresidir?", "answer": "Londra", "hint": "Thames" },
+    { "question": "Londra hangi nehrin kıyısındadır?", "answer": "Thames", "hint": "Nehir" },
+    { "question": "Thames üzerindeki kule?", "answer": "Tower Bridge", "hint": "Köprü" },
+    { "question": "Tower of London'da kimler tutulurdu?", "answer": "Mahkûmlar", "hint": "Kule" },
+    { "question": "İngiltere'nin kraliyet evi?", "answer": "Buckingham", "hint": "Saray" },
+    { "question": "Buckingham'da nöbet tutanlar?", "answer": "Muhafızlar", "hint": "Ayı şapka" },
+    { "question": "İngiltere'nin para birimi?", "answer": "Sterlin", "hint": "Pound" },
+    { "question": "Sterlin hangi simgeyle gösterilir?", "answer": "£", "hint": "L" },
+    { "question": "İngiltere hangi adadadır?", "answer": "Büyük Britanya", "hint": "Ada" },
+    { "question": "Büyük Britanya'nın kuzeyindeki ülke?", "answer": "İskoçya", "hint": "Edinburgh" }
+  ]
+}
