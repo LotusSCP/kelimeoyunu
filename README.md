@@ -78,6 +78,20 @@ macOS güvenlik duvarı 5173 / 3001’i sorarsa izin verin. Telefonda “güvenl
 
 LED tarayıcıyı tam ekran yapın (`F` veya View → Enter Full Screen). Host ayrı bir tablet veya laptop olsun.
 
+## Railway (internet üzerinden yayın)
+
+Projeyi GitHub'a gönderin, Railway'de **New Project → Deploy from GitHub repo** ile `LotusSCP/kelimeoyunu` deposunu seçin. Depo kök dizinindeki `railway.json`, web derlemesini ve sunucu başlatma komutlarını ayarlar. Railway'in oluşturduğu serviste **Settings → Networking → Generate Domain** ile herkese açık alan adını oluşturun.
+
+Ek ortam değişkeni gerekmez: Railway `PORT` değerini sağlar; sunucu bu portta `0.0.0.0` adresine bağlanır. Tek Railway servisi/örneği kullanın. Canlı adres şu yolları sunar:
+
+| Ne | Yol |
+| --- | --- |
+| Host paneli | `/host` |
+| LED ekranı | `/display` |
+| Buzzer | `/buzz` |
+
+Oyun durumu bellekte tutulur; sunucu yeniden başlatıldığında veya yeniden dağıtıldığında skorlar ve o anki oyun sıfırlanır. Birden fazla örneğe ölçeklemek de her örnekte ayrı durum oluşturur. Paket dosyaları depodan okunur; host panelinden yapılan düzenlemeler bellektedir ve kalıcı depoya yazılmaz.
+
 ## Yayın sırası
 
 Format: 4 kişi, 3 tur, her doğru **10 puan**, her sırada **3 dakika**. Yanlışta sunucu cevabı açıklar, zincir o halkadan devam eder, süre akar.
